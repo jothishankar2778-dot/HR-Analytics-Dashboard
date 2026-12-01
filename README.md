@@ -1,18 +1,18 @@
-HR Analytics Dashboard
+### HR Analytics Dashboard
 
 Here’s a professional overview of your HR Analytics Dashboard developed using Power BI.
 
-Project Title / Headline
+### Project Title / Headline
 
 HR Analytics Dashboard using Power BI
 
-Short Description
+### Short Description
 
 An interactive HR Analytics Dashboard designed to analyze employee data and provide insights into workforce distribution, employee performance, promotions, and attrition. The dashboard helps HR teams monitor key employee metrics and make data-driven decisions through dynamic visualizations and interactive filters.
 
 ⸻
 
-Tech Stack
+### Tech Stack
 
 * Power BI Desktop
 * DAX (Data Analysis Expressions)
@@ -21,13 +21,13 @@ Tech Stack
 
 ⸻
 
-Data Source
+### Data Source
 
 HR Analytics Dataset containing employee information, including department, job role, job level, gender, job satisfaction, overtime, service years, promotion status, and employment status.
 
 ⸻
 
-Features / Highlights
+### Features / Highlights
 
 📊 Interactive dashboard with filters and visualizations
 
@@ -51,7 +51,7 @@ Features / Highlights
 
 ⸻
 
-Multiple Visualizations
+### Multiple Visualizations
 
 * Bar Chart
 * Column Chart
@@ -63,7 +63,7 @@ Multiple Visualizations
 
 ⸻
 
-📌 Dynamic Capabilities
+### 📌 Dynamic Capabilities
 
 * Interactive filters for department, job role, and employee details
 * Dynamic DAX measures for employee calculations
@@ -73,7 +73,7 @@ Multiple Visualizations
 
 ⸻
 
-📌 Insights
+### 📌 Insights
 
 * Analyzed employee distribution across different departments and job roles.
 * Compared male and female employee representation.
@@ -84,7 +84,7 @@ Multiple Visualizations
 
 ⸻
 
-📊 Business Inputs & Insights
+### 📊 Business Inputs & Insights
 
 Business Inputs
 
@@ -94,7 +94,7 @@ Business Inputs
 * Analyze department-wise employee strength.
 * Evaluate employee satisfaction and overtime trends.
 
-Key Insights
+### Key Insights
 
 * Identified workforce distribution across departments.
 * Analyzed gender diversity within the organization.
@@ -104,7 +104,7 @@ Key Insights
 
 ⸻
 
-Screenshots / Demo
+### Screenshots / Demo
 
 Dashboard Overview
 
